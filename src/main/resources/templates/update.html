@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Update Student</title>
+</head>
+<body>
+  <h1>Update Product</h1>
+  <form action="#" th:action="@{/update/{id}(id=${student.id})}" method="post">
+    <label>Name:</label>
+    <input type="text" name="name" th:value="${student.name}" required /><br/>
+    <label>Email:</label>
+    <input type="email" name="mail" th:value="${student.mail}" required /><br/>
+    <input type="submit" value="Create" />
+  </form>
+</body>
+</html>
